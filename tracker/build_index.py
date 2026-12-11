@@ -419,10 +419,7 @@ class Builder:
             texts = [r[7] for r in rows]
             proof = [t for t in texts if CONFIRMED.search(t) and not NOT_CONFIRMED.search(t)]
             if not proof:
-                continue
-            # a group whose thoughts say the job was logged or applied before belongs to a logged job
-            if any(NOT_CONFIRMED.search(t) and re.search(r'(?i)logged|already applied', t) for t in texts):
-                continue
+                continue  # only a sentence that confirms this application counts ("already applied" ones do not)
             name = guess_name(proof + texts) or next(
                 (r[6] for r in rows if r[6] and JOB_WORD.search(r[6]) and not NOT_A_NAME.match(r[6])), '')
             if not name:

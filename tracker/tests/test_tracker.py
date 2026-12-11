@@ -47,7 +47,7 @@ class Fixture(unittest.TestCase):
                                                       'note': 'Lever form sent.'}]},
             # applied on Handshake, never logged at all
             {'kind': 'step', 'step': 10, 'run': '1', 'url': 'https://app.joinhandshake.com/job-search/9876543?page=2', 'title': 'Jobs | Handshake',
-             'thought': '(medium) Acme Forge Java API Developer is full-time, Richmond VA. Reading the posting.', 'actions': []},
+             'thought': '(medium) Acme Forge Java API Developer is full-time, Richmond VA, a different title from the role already applied.', 'actions': []},
             {'kind': 'step', 'step': 11, 'run': '1', 'url': 'https://app.joinhandshake.com/job-search/9876543?page=2', 'title': 'Jobs | Handshake',
              'thought': "(medium) The 'Application submitted!' toast is the stale one from before.", 'actions': []},
             {'kind': 'step', 'step': 12, 'run': '1', 'url': 'https://app.joinhandshake.com/job-search/9876543?page=2', 'title': 'Jobs | Handshake',
